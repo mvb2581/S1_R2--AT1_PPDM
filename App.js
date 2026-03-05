@@ -4,8 +4,9 @@ import { StyleSheet, Text, View } from 'react-native';
 export default function App() {
   return (
     <View style={styles.container}>
-      <Text>Open up App.js to start working on your app!</Text>
-      <StatusBar style="auto" />
+      <View style={[styles.box, { backgroundColor: "red" }]} />
+      <View style={[styles.box, { backgroundColor: "purple" }]} />
+      <View style={[styles.box, { backgroundColor: "blue" }]} />
     </View>
   );
 }
@@ -13,8 +14,14 @@ export default function App() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: '#fff',
-    alignItems: 'center',
-    justifyContent: 'center',
+    flexDirection: "row", 
+    justifyContent: "space-between", 
+    alignItems: "center",
+    padding: 20
   },
+
+  box: {
+    width: 80,
+    height: 80
+  }
 });
